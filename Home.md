@@ -1,1 +1,1 @@
-Welcome to the Learn-Scala wiki!
+Welcome to the rn-Scala wiki!
